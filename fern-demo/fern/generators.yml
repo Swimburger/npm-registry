@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/generators-yml.json
+default-group: npm-registry
+groups:
+  npm-registry:
+    generators:
+      - name: fernapi/fern-typescript-sdk
+        output:
+          location: npm
+          package-name: "@swimburger/npm-registry"
+          url: https://npm.pkg.github.com
+          token: ${SWIMBURGER_GH_NPM_AUTH_TOKEN}
+        config: {}
+        version: 3.3.2
